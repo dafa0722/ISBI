@@ -1,1 +1,88 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home</title>
+<style>
+  :root { --ink:#1f2a2e; --muted:#5b6a6f; --sage:#7a9a8a; --sage-dark:#3f6354; --paper:#fbfaf7; --line:#d9dfdb; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--ink); background:var(--paper); line-height:1.65; }
+  header, section, footer { padding: 2.5rem 1.25rem; }
+  .wrap { max-width: 44rem; margin: 0 auto; }
+  nav { background: var(--ink); padding: .9rem 1.25rem; }
+  nav .wrap { display:flex; gap:1.5rem; align-items:baseline; flex-wrap:wrap; }
+  nav a { color:#fff; text-decoration:none; font-family: system-ui, sans-serif; font-size:.95rem; }
+  nav .brand { font-weight:700; margin-right:auto; font-size:1.05rem; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); line-height:1.15; margin:0 0 1rem; }
+  h2 { font-size:1.5rem; margin:0 0 .75rem; }
+  p { margin: 0 0 1rem; }
+  .hero { background: var(--sage); color:#fff; }
+  .hero p { font-size:1.15rem; max-width: 36rem; }
+  .price { font-family: system-ui, sans-serif; font-size:1.6rem; font-weight:700; }
+  .btn { display:inline-block; margin-top:.5rem; padding:.8rem 1.4rem; background:var(--ink); color:#fff; text-decoration:none; font-family:system-ui,sans-serif; font-weight:600; border-radius:4px; }
+  .btn:focus-visible, nav a:focus-visible { outline:3px solid #ffd479; outline-offset:2px; }
+  section + section { border-top:1px solid var(--line); }
+  footer { background:#eef1ee; color:var(--muted); font-family:system-ui,sans-serif; font-size:.9rem; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">Lillen Ergo</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About us</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Lillen Mini: the chair made for smaller people</h1>
+    <p>We love comfortable sitting. Our chair is a great choice for people who are shorter than average and have never felt that an office chair really fits them.</p>
+    <p class="price">3,990 SEK</p>
+    <a class="btn" href="contact.html">Order the Lillen Mini</a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Why this chair?</h2>
+    <p>Most office chairs are built for taller people, so feet dangle and the backrest ends up in the wrong place. The Lillen Mini was designed in Sweden with a lower and shallower seat so that it sits better for many smaller users. It is a very comfortable chair that people really like, and it works well both at home and at the office.</p>
+    <p>The chair has a breathable mesh back, a soft seat cushion and a lumbar support that can be moved up and down. It comes in graphite and sage green. Assembly is easy and takes around fifteen minutes.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Size and measurements</h2>
+    <p>The seat height can be adjusted from 36 to 46 cm, which means most people between 145 and 165 cm tall can rest their feet flat on the floor. The seat is 43 cm wide and the seat depth can be adjusted between 38 and 43 cm, so it is easy to keep the back of the knees free. The backrest is 52 cm tall, which is lower than on a standard chair, and the armrests can be set between 15 and 23 cm above the seat. The five-star base is 62 cm across, so it does not take up much space under a desk.</p>
+    <p>The whole chair weighs 12.5 kg.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Strength and materials</h2>
+    <p>It supports users up to 120 kg. The frame is made of reinforced nylon and steel, the gas lift is certified to class 4, and the casters are 50 mm for smooth rolling on hard floors and carpet. We offer a 5-year warranty on the frame.</p>
+    <p>The mesh is made partly from recycled yarn. Our team tests every chair before it leaves the workshop.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What people say</h2>
+    <p>Customers tell us that our chair is the first one that actually felt right. They say it helps them sit for longer without getting tired, and many have already recommended it to their colleagues.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Lillen Ergo. This is a fictional brand created for a university assignment.</p>
+  </div>
+</footer>
+
+</body>
+</html>
